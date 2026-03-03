@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Trafalgur Healthcare</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      plugins: [daisyui],
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/daisyui@latest/dist/full.js"></script>
+</head>
+<body>
+<!-- Header section -->
+
+<nav class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center">
+    
+    <div class="flex items-center gap-2">
+        <div class="bg-blue-500 text-white w-10 h-10 flex items-center justify-center rounded-full font-bold text-xl">T</div>
+        <span class="text-2xl font-bold text-slate-800">Trafalgar</span>
+    </div>
+
+    <ul class="hidden md:flex items-center gap-8 text-slate-500 font-medium">
+        <li><a href="#" class="text-slate-900 font-bold  pb-1">Home</a></li>
+        <li><a href="#" class="hover:text-slate-900 transition">Find a doctor</a></li>
+        <li><a href="#" class="hover:text-slate-900 transition">Apps</a></li>
+        <li><a href="#" class="hover:text-slate-900 transition">Testimonials</a></li>
+        <li><a href="#" class="hover:text-slate-900 transition">About us</a></li>
+    </ul>
+
+    
+</nav>
+
+ <!-- Hero section -->
+<section class="max-w-7xl mx-auto px-6 py-12 md:py-24 flex flex-col-reverse md:flex-row items-center gap-12">
+        
+        <div class="w-full md:w-1/2 text-center md:text-left">
+            <h1 class="text-3xl md:text-5xl font-bold text-slate-800 leading-tight">
+                Virtual healthcare <br class="hidden md:block"> for you
+            </h1>
+            <p class="my-10 text-slate-500 text-lg md:text-xl leading-relaxed">
+                Trafalgar provides progressive, and affordable healthcare, accessible on mobile and online for everyone
+            </p>
+            <button class=" bg-blue-500 hover:bg-blue-600 text-white font-semibold py-3 px-10 rounded-full transition duration-300">
+                Consult today
+            </button>
+        </div>
+
+        <div class="w-full md:w-1/2">
+            <img src="./assets/images/banner-img.png" alt="Healthcare Illustration" class="w-full h-auto">
+        </div>
+
+    </section>
+
+
+    <!-- services section -->
+
+    <section style="background-image: url('./assets//images/Frame.png'); background-repeat: no-repeat; " class="py-16 bg-white ">
+  <div  class="max-w-6xl mx-auto px-4 text-center ">
+    
+
+    <h2 class="text-3xl md:text-5xl font-bold text-slate-800 leading-tight">Our services</h2>
+    <div class="w-12 h-1 bg-gray-300 mx-auto my-4"></div>
+    <p class="my-10 text-slate-500 text-lg md:text-xl leading-relaxed">
+      We provide to you the best choices for your health needs and make sure you get the best treatment.
+    </p>
+
+    <!-- Services Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 m-8">
+      
+     
+      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition">
+        <img src="./assets/icons/icon-1.png" class="mx-auto w-44 mb-4" />
+        <h3 class="text-lg font-semibold mb-2">Search doctor</h3>
+        <p class="text-sm text-gray-500">
+          Choose your doctor from thousands of specialist and trusted hospitals.
+        </p>
+      </div>
+
+      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition">
+        <img src="./assets/icons/icon-2.png" class="mx-auto w-44 mb-4" />
+        <h3 class="text-lg font-semibold mb-2">Online pharmacy</h3>
+        <p class="text-sm text-gray-500">
+          Buy medicines with our mobile application with a simple delivery system.
+        </p>
+      </div>
+
+      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition">
+        <img src="./assets/icons/icon-3.png" class="mx-auto w-44 mb-4" />
+        <h3 class="text-lg font-semibold mb-2">Consultation</h3>
+        <p class="text-sm text-gray-500">
+          Free consultation with our trusted doctors and best recommendations.
+        </p>
+      </div>
+
+      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg  transition">
+        <img src="./assets/icons/icon-4.png" class="mx-auto w-44 mb-4" />
+        <h3 class="text-lg font-semibold mb-2">Details info</h3>
+        <p class="text-sm text-gray-500">
+          Get detailed information and professional health advice anytime.
+        </p>
+      </div>
+
+      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition">
+        <img src="./assets/icons/icon-5.png" class="mx-auto w-44 mb-4" />
+        <h3 class="text-lg font-semibold mb-2">Emergency care</h3>
+        <p class="text-sm text-gray-500">
+          Get 24/7 urgent care for yourself and your loved ones.
+        </p>
+      </div>
+
+      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition">
+        <img src="./assets/icons/icon-6.png" class="mx-auto mb-4 w-44" />
+        <h3 class="text-lg font-semibold mb-2">Tracking</h3>
+        <p class="text-sm text-gray-500">
+          Track and save your medical history and health data.
+        </p>
+      </div>
+
+    </div>
+
+
+    <div class="mt-12">
+      <button class="px-8 py-3 border border-blue-500 text-blue-500 rounded-full hover:bg-blue-500 hover:text-white transition">
+        Learn more
+      </button>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- providers section -->
+
+    <section class="max-w-7xl mx-auto px-6 py-12 md:py-24 flex flex-col-reverse md:flex-row items-center gap-12">
+        <div class="w-full md:w-1/2">
+            <img src="./assets/images/leading-healthcare-providers.png" alt="Healthcare Illustration" class="w-full h-auto">
+        </div>
+        <div class="w-full md:w-1/2 text-center md:text-left">
+            <h1 class="text-3xl md:text-5xl font-bold text-slate-800 leading-tight">
+                Leading healthcare <br class="hidden md:block">  providers 
+            </h1>
+            <p class="my-10 text-slate-500 text-lg md:text-xl leading-relaxed">
+               Trafalgar provides progressive, and affordable healthcare, accessible on mobile and online for everyone. To us, it’s not just work. We take pride 
+in the solutions we deliver
+            </p>
+            <button class=" text-blue-500 hover:bg-blue-600 hover:text-white bg-white font-semibold py-3 px-10 border border-blue-500  rounded-full transition duration-300">
+                Consult today
+            </button>
+        </div>
+
+        
+
+    </section>
+</body>
+</html>
